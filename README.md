@@ -1,2 +1,2 @@
 # ProyectosQUEQUE
-Mis Proyectos perosnales ( a veces no tanto)
+Mis Proyectos personales (a veces no tanto)
